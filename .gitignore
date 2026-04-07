@@ -1,0 +1,41 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Node / Next.js (frontend)
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local vector DB and uploaded files (regenerated at runtime)
+backend/data/uploads/
+backend/data/qdrant/
+
+# Root data volume (Docker bind mount artifacts)
+/data/
+
+# Accidental key dump files (use .env instead)
+Firecrawl*.txt
